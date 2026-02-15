@@ -1,0 +1,142 @@
+{
+  "business": {
+    "name": "Potirik Somabeto Mess",
+    "nameBengali": "পৈতৃক সমবেত",
+    "tagline": "Your Home Away From Home",
+    "description": "A peaceful, affordable accommodation perfect for students and working professionals. Experience comfortable living with hygienic home-style meals and modern amenities.",
+    "address": "12, Old Nimta Rd, Nabin Pally, Adarsha Pally, Belgharia, Kolkata, West Bengal 700056",
+    "mapsUrl": "https://www.google.com/maps/place/Poitrik+Samobeto/@22.6131789,88.2791805,13z/data=!4m10!1m2!2m1!1spotrik+somabeto!3m6!1s0x39f89d79124d2a07:0xd9365d713f6eccfc!8m2!3d22.6695085!4d88.3803106!15sChBwb2l0cmlrIHNvbW9iZXRv!16s%2Fg%2F11kpqx3_8z?entry=ttu",
+    "phone": "+91 98046 99907",
+    "phones": ["+91 98046 99907", "+91 90622 16753"],
+    "owner": {
+      "name": "Goutam Mallik",
+      "role": "Owner"
+    },
+    "ceo": {
+      "name": "Mita Mallik",
+      "role": "CEO / Manager"
+    },
+    "vision": "To provide a safe, comfortable, and affordable living space where students and professionals can thrive while enjoying nutritious home-cooked meals and a supportive community.",
+    "mission": "We are committed to maintaining high standards of hygiene, comfort, and service. Our mission is to create a welcoming environment that feels like home, with care and attention to every detail."
+  },
+  "rooms": [
+    {
+      "id": "single",
+      "name": "Single Room",
+      "description": "A private room for those who prefer personal space. Ideal for focused study or work. Includes all basic amenities and full meal plan.",
+      "price": 8500,
+      "features": ["Private space", "Study table", "Wardrobe", "Full meals included"]
+    },
+    {
+      "id": "double",
+      "name": "Double Sharing Room",
+      "description": "Shared accommodation for two. Perfect for friends or those looking for affordable living. Comfortable and budget-friendly with all facilities.",
+      "price": 6500,
+      "features": ["Shared with one", "Individual lockers", "Study space", "Full meals included"]
+    },
+    {
+      "id": "triple",
+      "name": "Triple Sharing Room",
+      "description": "Economical option for three occupants. Great for students seeking the most budget-friendly option without compromising on quality.",
+      "price": 5500,
+      "features": ["Shared with two", "Individual lockers", "Study area", "Full meals included"]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "meals",
+      "name": "Daily Meals",
+      "description": "Breakfast, Lunch & Dinner",
+      "icon": "utensils"
+    },
+    {
+      "id": "food",
+      "name": "Hygienic Home-style Food",
+      "description": "Fresh, nutritious home-cooked meals",
+      "icon": "heart"
+    },
+    {
+      "id": "wifi",
+      "name": "Free Wi-Fi",
+      "description": "High-speed internet connectivity",
+      "icon": "wifi"
+    },
+    {
+      "id": "library",
+      "name": "Library / Study Area",
+      "description": "Quiet space for study and work",
+      "icon": "book"
+    },
+    {
+      "id": "water",
+      "name": "Clean Drinking Water",
+      "description": "RO purified water available",
+      "icon": "droplet"
+    },
+    {
+      "id": "newspaper",
+      "name": "Newspaper",
+      "description": "Daily newspapers for reading",
+      "icon": "newspaper"
+    },
+    {
+      "id": "water24",
+      "name": "24×7 Water Supply",
+      "description": "Round-the-clock water availability",
+      "icon": "faucet"
+    },
+    {
+      "id": "peaceful",
+      "name": "Peaceful Environment",
+      "description": "Quiet neighborhood for concentration",
+      "icon": "leaf"
+    }
+  ],
+  "gallery": [
+    { "id": 1, "image": "galary01", "alt": "Mess shop and canteen area", "placeholder": "Mess Shop" },
+    { "id": 2, "image": "galaryn04", "alt": "Study area - resident reading", "placeholder": "Study Area" },
+    { "id": 3, "image": "galary08", "alt": "Mess canteen and provision store", "placeholder": "Canteen" },
+    { "id": 4, "image": "galary05", "alt": "Alumni memory - family at beach", "placeholder": "Alumni Memory" },
+    { "id": 5, "image": "galary06", "alt": "Courtyard and common area", "placeholder": "Common Area" },
+    { "id": 6, "image": "dining", "alt": "Common dining area", "placeholder": "Dining" },
+    { "id": 7, "image": "room-single", "alt": "Single room", "placeholder": "Single Room" },
+    { "id": 8, "image": "room-double", "alt": "Double sharing room", "placeholder": "Double Room" },
+    { "id": 9, "image": "room-triple", "alt": "Triple sharing room", "placeholder": "Triple Room" },
+    { "id": 10, "image": "study", "alt": "Study area", "placeholder": "Study Area" },
+    { "id": 11, "image": "entrance", "alt": "Entrance and common area", "placeholder": "Entrance" }
+  ],
+  "alumniMessages": [
+    { "id": 1, "name": "Sahin SK", "message": "I was here for preparing govt job. The study area and peaceful environment helped me a lot. Best mess in Belgharia!", "batch": "2016-2024" },
+    { "id": 2, "name": "Raju SK", "message": "I was here for doing family job in Kolkata. This place is like home. Clean rooms, homely food, and owners treat everyone with care.", "batch": "2000-present" },
+    { "id": 3, "name": "Sayan Saha", "message": "I was here for college. The study area and Wi-Fi were perfect for my preparation. Highly recommend for students!", "batch": "2022-2026" },
+    { "id": 4, "name": "Nilash Das", "message": "I was here for preparing govt job. Affordable, hygienic, and the food tasted like home. Great memories!", "batch": "2022-2025" },
+    { "id": 5, "name": "Bikram Barman", "message": "I was here for doing family job. Even for short stay, I felt welcomed. Facilities are top-notch and staff is very helpful.", "batch": "2025-2025" },
+    { "id": 6, "name": "Sultan Salauddin", "message": "I was here for college. Great atmosphere and homely food. Study area helped me focus. Highly recommend!", "batch": "2018-2022" },
+    { "id": 7, "name": "Bikram Karmakar", "message": "I was here for preparing govt job. The mess provided comfortable and focused environment. Thank you!", "batch": "2020-2024" },
+    { "id": 8, "name": "Aftab SK", "message": "I was here for college. Clean rooms and nutritious meals. Best in Belgharia for students!", "batch": "2019-2023" },
+    { "id": 9, "name": "Kousik Mallik", "message": "I was here for doing family job. The owners are very caring and the food is always fresh. Great experience!", "batch": "2021-2025" },
+    { "id": 10, "name": "Samrat", "message": "I was here for preparing govt job. Affordable and peaceful. Perfect for exam preparation.", "batch": "2020-2024" },
+    { "id": 11, "name": "Debanjan", "message": "I was here for college. The study area and Wi-Fi helped me a lot. Wonderful stay!", "batch": "2022-2026" },
+    { "id": 12, "name": "Subhadeep Ghosal", "message": "I was here for doing family job. Hygienic food, clean facilities, and supportive environment. Highly recommend!", "batch": "2018-2022" },
+    { "id": 13, "name": "Sourab", "message": "I was here for preparing govt job. The peaceful atmosphere and daily meals were perfect. Thank you!", "batch": "2021-2025" },
+    { "id": 14, "name": "Pritam DA", "message": "I was here for college. Great value for money. Homely feel and friendly staff. Best PG in the area!", "batch": "2019-2023" },
+    { "id": 15, "name": "Majidur", "message": "I was here for doing family job. Clean, affordable, and the food tasted like home. Excellent mess!", "batch": "2020-2024" }
+  ],
+  "alumniMembers": [
+    { "id": 1, "name": "Sahin SK", "batch": "2016-2024", "role": "Former Resident" },
+    { "id": 2, "name": "Raju SK", "batch": "2000-present", "role": "Long-term Resident" },
+    { "id": 3, "name": "Sayan Saha", "batch": "2022-2026", "role": "Student" },
+    { "id": 4, "name": "Nilash Das", "batch": "2022-2025", "role": "Former Resident" },
+    { "id": 5, "name": "Bikram Barman", "batch": "2025-2025", "role": "Former Resident" },
+    { "id": 6, "name": "Sultan Salauddin", "batch": "2018-2022", "role": "Former Resident" },
+    { "id": 7, "name": "Bikram Karmakar", "batch": "2020-2024", "role": "Former Resident" },
+    { "id": 8, "name": "Aftab SK", "batch": "2019-2023", "role": "Former Resident" },
+    { "id": 9, "name": "Kousik Mallik", "batch": "2021-2025", "role": "Former Resident" },
+    { "id": 10, "name": "Samrat", "batch": "2020-2024", "role": "Former Resident" },
+    { "id": 11, "name": "Debanjan", "batch": "2022-2026", "role": "Student" },
+    { "id": 12, "name": "Subhadeep Ghosal", "batch": "2018-2022", "role": "Former Resident" },
+    { "id": 13, "name": "Sourab", "batch": "2021-2025", "role": "Former Resident" },
+    { "id": 14, "name": "Pritam DA", "batch": "2019-2023", "role": "Former Resident" },
+    { "id": 15, "name": "Majidur", "batch": "2020-2024", "role": "Former Resident" }
+  ]
+}
